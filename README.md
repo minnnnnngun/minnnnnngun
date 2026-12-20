@@ -1,11 +1,7 @@
-<!-- minnnnnngun GitHub Profile README -->
+<!-- minnnnnngun GitHub Profile README · v2 (헤더를 도트 LED 배너로 교체) -->
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:1E1B4B,100:0EA5E9&height=220&section=header&text=MINNNNNGUN&fontColor=E0F2FE&fontSize=52&animation=fadeIn"
-    width="100%"
-    alt="MINNNNNGUN profile header"
-  />
+  <img src="./banner.svg" width="100%" alt="MINNNNNGUN dot-matrix header" />
 </p>
 
 <h1 align="center">안녕하세요, minnnnnngun입니다 👋</h1>
