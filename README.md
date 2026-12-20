@@ -1,7 +1,7 @@
-<!-- minnnnnngun GitHub Profile README · v2 (헤더를 도트 LED 배너로 교체) -->
+<!-- minnnnnngun GitHub Profile README · v3 (도트 LED 배너, 첨부 링크 방식) -->
 
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="MINNNNNGUN dot-matrix header" />
+  <img src="https://github.com/user-attachments/assets/6e115763-1ae0-42cf-a177-a9636f49a39e" width="100%" alt="MINNNNNGUN dot-matrix header" />
 </p>
 
 <h1 align="center">안녕하세요, minnnnnngun입니다 👋</h1>
