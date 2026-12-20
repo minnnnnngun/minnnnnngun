@@ -57,19 +57,15 @@
 ## 📫 Contact
 
 <p align="center">
-  <a href="mailto:mingeon0828@gmail.com" aria-label="Email">
-    <img
-      src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/%EB%AF%BC%EA%B1%B4-%EB%B0%95-299667421/" aria-label="LinkedIn">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
-  </a>
+  <a href="mailto:mingeon0828@gmail.com"><img src="https://img.shields.io/badge/Email-050816?style=for-the-badge&logo=gmail&logoColor=7DD3FC&labelColor=1E1B4B" alt="Email" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/%EB%AF%BC%EA%B1%B4-%EB%B0%95-299667421/"><img src="https://img.shields.io/badge/LinkedIn-050816?style=for-the-badge&logo=linkedin&logoColor=A78BFA&labelColor=1E1B4B" alt="LinkedIn" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3000&pause=1200&color=7DD3FC&center=true&vCenter=true&width=600&height=40&lines=Keep+building.+Keep+exploring.;Thanks+for+visiting+%E2%9C%A6" alt="Keep building. Keep exploring." />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E1B4B,100:050816&height=120&section=footer" width="100%" alt="footer" />
 </p>
 
 <p align="center">
