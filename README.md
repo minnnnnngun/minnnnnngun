@@ -4,7 +4,7 @@
   <img src="https://github.com/user-attachments/assets/6e115763-1ae0-42cf-a177-a9636f49a39e" width="100%" alt="MINNNNNGUN dot-matrix header" />
 </p>
 
-<h1 align="center">안녕하세요, minnnnnngun입니다 👋</h1>
+<h1 align="center">안녕하세요, minnnnnngun입니다 </h1>
 
 <p align="center">
   프론트엔드와 UI 인터랙션을 탐구하며, 작은 것을 빠르게 만들고 배웁니다.
@@ -73,5 +73,5 @@
 </p>
 
 <p align="center">
-  <em>Keep building. Keep exploring. 🚀</em>
+  <em>Keep building. Keep exploring. </em>
 </p>
