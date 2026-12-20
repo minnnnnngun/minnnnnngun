@@ -34,6 +34,7 @@
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=minnnnnngun&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
 </p>
+
 ## 🌈 Contribution Map
 
 <p align="center">
