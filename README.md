@@ -62,5 +62,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E1B4B,100:050816&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:1E1B4B,100:0EA5E9&height=4&section=footer" width="100%" alt="footer line" />
 </p>
