@@ -62,5 +62,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=shark&color=0:0EA5E9,50:1E1B4B,100:050816&height=100&section=footer&reversal=true" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:1E1B4B,100:0EA5E9&height=70&section=footer&text=THANKS%20FOR%20VISITING&fontSize=20&fontColor=E0F2FE&fontAlignY=55" width="100%" alt="footer" />
 </p>
