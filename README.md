@@ -9,41 +9,31 @@
 <p align="center">
   프론트엔드와 UI 인터랙션을 탐구하며, 작은 것을 빠르게 만들고 배웁니다.
 </p>
-
-## Tech Stack
+## ⚡ Tech Stack
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="46" alt="React" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="46" alt="JavaScript" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="46" alt="TypeScript" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="46" alt="HTML" />
-  &nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="46" alt="CSS" />
+  <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,python&theme=dark&perline=6" alt="Tech Stack" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark&perline=5" alt="Tools" />
 </p>
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=minnnnnngun&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050816&title_color=7DD3FC&text_color=CBD5E1&icon_color=A78BFA&locale=kr&cache_seconds=21600"
-    width="500"
-    alt="GitHub statistics"
-  />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=minnnnnngun&show_icons=true&include_all_commits=true&hide_border=true&bg_color=050816&title_color=7DD3FC&text_color=CBD5E1&icon_color=A78BFA&ring_color=7DD3FC&locale=kr&cache_seconds=21600" alt="GitHub statistics" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=minnnnnngun&layout=compact&langs_count=6&hide_border=true&bg_color=050816&title_color=7DD3FC&text_color=CBD5E1&locale=kr&cache_seconds=21600" alt="Most used languages" />
 </p>
-
-## 🔥 Most Used Language
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=minnnnnngun&layout=compact&langs_count=8&hide_border=true&bg_color=050816&title_color=7DD3FC&text_color=CBD5E1&card_width=420&locale=kr&cache_seconds=21600"
-    width="420"
-    alt="Most used programming languages"
-  />
+  <img src="https://streak-stats.demolab.com?user=minnnnnngun&locale=ko&hide_border=true&background=050816&ring=7DD3FC&fire=A78BFA&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=7DD3FC&sideLabels=CBD5E1&dates=64748B&stroke=1E1B4B" alt="GitHub Streak" />
 </p>
 
+## 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=minnnnnngun&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
+</p>
 ## 🌈 Contribution Map
 
 <p align="center">
