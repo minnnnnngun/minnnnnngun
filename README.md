@@ -67,7 +67,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:1E1B4B,100:050816&height=120&section=footer" width="100%" alt="footer" />
 </p>
-
-<p align="center">
-  <em>Keep building. Keep exploring. </em>
-</p>
