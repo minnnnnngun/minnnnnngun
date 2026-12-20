@@ -32,9 +32,7 @@
 
 ## 🏆 Trophies
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=minnnnnngun&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
-</p>
+<img src="https://github-profile-trophy-theta-pink-91.vercel.app/?username=minnnnnngun&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
 
 ## 🌈 Contribution Map
 
